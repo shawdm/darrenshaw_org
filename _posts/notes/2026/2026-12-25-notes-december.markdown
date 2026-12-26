@@ -1,7 +1,7 @@
 ---
 layout: notes
 title: "Put down the tweezers"
-date: 2026-12-225 10:00:00 +0000
+date: 2026-12-25 10:00:00 +0000
 categories: [ notes ]
 tags: [ software, web, feed ]
 excerpt: Things I've been listening to, watching and reading in December 2026.
